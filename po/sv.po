@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2024-06-01 21:16+0200\n"
-"PO-Revision-Date: 2026-12-02 10:07+0000\n"
+"PO-Revision-Date: 2026-12-02 10:10+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/autohide-battery/"
@@ -22,16 +22,18 @@ msgstr ""
 
 #: prefs.js:27
 msgid "If you changed maximum charging level to extend battery life"
-msgstr "Om du ändrat maximal laddningsnivå för att utöka batteriets livstid"
+msgstr ""
+"Om du har ändrat maxgränsen för laddning för att förlänga batteriets "
+"livslängd"
 
 #: prefs.js:29
 msgid "Hide on battery level above"
-msgstr "Dölj vid batterinivå över"
+msgstr "Dölj när batterinivån överstiger"
 
 #: prefs.js:43
 msgid "For laptops often jumping between charging and discharging"
-msgstr "För bärbara datorer som ofta hoppar mellan laddning och urladdning"
+msgstr "För bärbara datorer där laddning och urladdning ofta växlar"
 
 #: prefs.js:45
 msgid "Hide battery even on discharge if the level is above"
-msgstr "Dölj batteri även vid urladdning om nivån är över"
+msgstr "Dölj batteriikonen även när datorn körs på batteri om nivån överstiger"
